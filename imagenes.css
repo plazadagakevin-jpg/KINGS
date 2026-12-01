@@ -1,0 +1,32 @@
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.tarjeta {
+    width: 250px;
+    text-align: center;
+    background-color: #F9B53C;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tarjeta img {
+    display: block;
+    width: 80%;
+    height: 180px;
+    object-fit: cover;
+    margin: auto;
+}
+
+.tarjeta h3 {
+    margin: 10px;
+}
+
+.tarjeta p {
+    padding: 0 10px 10px;
+}

@@ -1,0 +1,126 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #101313;
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor de la tabla */
+.horarios {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    overflow-x: auto;
+}
+
+/* Cada partido */
+.partido {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr);
+    align-items: center;
+    gap: 8px;
+
+    min-width: 320px;
+    margin-bottom: 5px;
+    padding: 7px 12px;
+
+    background: linear-gradient(90deg, #292e2e, #454949, #292e2e);
+    border-left: 5px solid #00ffc3;
+    border-right: 5px solid #00ffc3;
+    border-radius: 12px;
+
+    color: #00ffc3;
+}
+
+/* Equipos */
+.equipo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    min-width: 0;
+
+    list-style: none;
+}
+
+.visitante {
+    justify-content: flex-start;
+}
+
+/* Nombres de los equipos */
+.nombre {
+    font-size: clamp(9px, 1.5vw, 14px);
+    font-weight: bold;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Escudos */
+.escudo {
+    display: block;
+    flex-shrink: 0;
+
+    width: 35px;
+    height: 35px;
+
+    object-fit: contain;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+}
+
+/* VS central */
+.vs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 38px;
+
+    background: #00ffc3;
+    border-radius: 8px;
+    color: #101313;
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 480px) {
+    body {
+        padding: 8px;
+    }
+
+    .partido {
+        grid-template-columns: minmax(0, 1fr) 36px minmax(0, 1fr);
+        gap: 4px;
+        padding: 6px;
+    }
+
+    .escudo {
+        width: 25px;
+        height: 25px;
+    }
+
+    .vs {
+        width: 36px;
+        height: 32px;
+        font-size: 12px;
+    }
+
+    .equipo {
+        gap: 4px;
+    }
+
+    .nombre {
+        font-size: 9px;
+    }
+}

@@ -1,0 +1,96 @@
+/* Configuración general */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #cddf89;
+}
+
+/* Menú principal */
+.menu {
+    width: 100%;
+}
+
+.menu > ul {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+/* Elementos del menú */
+.menu li {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+/* Enlaces */
+.menu a {
+    display: block;
+    padding: clamp(7px, 1.2vw, 14px);
+    background-color: #F9B53C;
+    text-decoration: none;
+    color: #191C26;
+    text-align: center;
+    font-size: clamp(11px, 1.2vw, 16px);
+    overflow-wrap: anywhere;
+}
+
+/* Efecto al pasar el ratón */
+.menu a:hover {
+    background-color: #CC673B;
+}
+
+/* Submenús */
+.menu li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    flex-direction: column;
+    min-width: 100%;
+    width: max-content;
+    max-width: min(90vw, 300px);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    z-index: 1000;
+}
+
+/* Mostrar submenús */
+.menu li:hover > ul {
+    display: flex;
+}
+
+/* Opciones de los submenús */
+.menu li ul li {
+    width: 100%;
+}
+
+/* Pantallas pequeñas */
+@media (max-width: 600px) {
+    .menu > ul {
+        flex-wrap: wrap;
+    }
+
+    .menu > ul > li {
+        flex: 1 1 33.333%;
+    }
+
+    .menu a {
+        font-size: clamp(10px, 3vw, 14px);
+        padding: 9px 5px;
+    }
+
+    .menu li ul {
+        width: max-content;
+        max-width: 90vw;
+    }
+}
+
+

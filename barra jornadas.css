@@ -1,0 +1,36 @@
+.menu ul {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+	
+}
+
+.menu a {
+    display: block;
+    padding: 10px;
+    background-color: #F9B53C;
+    text-decoration: none;
+    color: #191C26;
+}
+
+.menu a:hover {
+    background-color: #CC673B;
+}
+
+/* Ocultar los submenús */
+.menu ul li ul {
+    display: none;
+    position: absolute;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+/* Mostrar el submenú al pasar el ratón */
+.menu ul li:hover > ul {
+    display: flex;
+}
+
+.menu ul li {
+    position: relative;
+}
